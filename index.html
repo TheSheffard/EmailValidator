@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email validator</title>
+    <!-- THE CSS LINK -->
+    <link href="./style.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+    <!-- <main> -->
+    <div class="main_container">
+        <div class="left_section">
+            <div class="Top_content">
+                <p>Stay updated!</p>
+                <h6>join 60,000+ product managers receving monthly<br> updates on:</h6>
+            </div>
+            <div class="sub_content">
+                <p>Products discovery and building what matters</p>
+                <p>Measuring to ensure updates are success</p>
+                <p>And more!</p>
+            </div>
+            <div class="The_form">
+                <form class="The_form">
+                    <label for="email">Email Adress</label><br>
+                    <br>
+                    <input type="text" class="Email" placeholder="email@company.com"><span class="err"></span>
+
+                    <button type="button" id="btn" onclick="validateEmail()">
+                        Subscribe to monthly newsletter</button>
+                </form>
+            </div>
+
+        </div>
+        <div class="right_section">
+            <img src="images/pexels-anna-nekrashevich-8534384.jpg">
+        </div>
+    </div>
+    <!-- </main> -->
+    <script src="index.js"></script>
+
+</body>
+
+</html>

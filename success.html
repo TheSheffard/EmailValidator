@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>success</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="success">
+        <div class="succ_conatiner">
+            <p>Thanks for <br> subscribing!</p>
+
+            <p>A confirmation email has been sent to <br><span id="emailPlaceholder"> RichDotCom@gmail.com.</span> please open it and click <br>the button inside to confirm your subscription</p>
+            <button class="succ_btn">Dismiss message</button>
+        </div>
+    </div>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const email = urlParams.get('email');
+        const emailPlaceholder = document.getElementById('emailPlaceholder');
+        emailPlaceholder.textContent = email;
+
+    </script>
+</body>
+</html>
